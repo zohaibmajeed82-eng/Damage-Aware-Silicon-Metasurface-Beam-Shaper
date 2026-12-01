@@ -4,7 +4,7 @@
 ---
 
 ## 📄 Documents
-- **[Full Report (PDF)](Damage-aware_ppt.pdf)**
+- **[Full Report (PDF)](Damage-aware_silicon_report.pdf)**
 - **[Presentation Slides (PDF)](Damage-aware_ppt.pdf)**
 
 ## Overview

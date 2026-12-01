@@ -4,8 +4,8 @@
 ---
 
 ## 📄 Documents
-- **[Full Report (PDF)](report.pdf)**
-- **[Presentation Slides (PDF)](slides.pdf)**
+- **[Full Report (PDF)](Damage-aware_ppt.pdf)**
+- **[Presentation Slides (PDF)](Damage-aware_ppt.pdf)**
 
 ## Overview
 High-power laser processing (welding, cutting, annealing, cleaning) often needs a **flat-top beam**

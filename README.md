@@ -5,8 +5,8 @@
 ---
 
 ## 📄 Documents
-- **[Full Report (PDF)](Damage-aware_silicon_report.pdf)**
-- **[Presentation Slides (PDF)](Damage-aware_ppt.pdf)**
+- **[Full Report (PDF)](metasurface_report_final.pdf)**
+- **[Presentation Slides (PDF)](Damage-aware_silicon_beam_ppt.pdf)**
 
 ## Overview
 High-power laser processing (welding, cutting, annealing, cleaning) often needs a **flat-top beam**

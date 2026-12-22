@@ -17,8 +17,11 @@ Standard metasurface design picks each meta-atom only for the phase it adds. Thi
 silicon fins give the **same phase but very different internal fields**, and uses that freedom to design a
 1064 nm Gaussian-to-flat-top beam shaper whose hottest spot stays low **even with realistic fabrication errors**.
 
-To our knowledge, this is the first study to use internal field enhancement as the selection criterion
-among phase-degenerate meta-atoms.
+Earlier work selected silicon meta-atoms whose strongest field lies in air
+([Yu 2021](https://doi.org/10.3390/photonics8040107), [Tang 2022](https://doi.org/10.3390/photonics9010039)).
+This project quantifies how much the internal peak field varies among fins of equal phase, and selects fins by
+their fluence-weighted peak field under fabrication errors. To our knowledge, this worst-case,
+fabrication-aware selection has not been reported before.
 
 ## Key Results
 - **Same phase, different field:** fins with the same phase differ in peak internal field by a median of **2.32×** across 28 phase bins; the fin a standard design picks (highest transmission) carries a median **1.50×** more field than the gentlest one.
@@ -54,8 +57,8 @@ femtosecond and picosecond pulses. It does not report a measured laser-induced d
 Follow-up project: [Single-Etch Damage-Aware Dielectric Metasurfaces for High-Power Circular Flat-Top Beam Shaping](https://github.com/zohaibmajeed82-eng/Single-Etch-Damage-Aware-Dielectric-Metasurfaces-for-High-Power-Circular-Flat-Top-Beam-Shaping), which replaces multiple etch heights with multiple 2D pillar shapes at a single etch depth.
 
 ## Files
-- `Damage-aware_silicon_report.pdf`: full report
-- `Damage-aware_ppt.pdf`: presentation slides
+- `metasurface_report_final.pdf`: full report
+- `Damage-aware_silicon_beam_ppt.pdf`: presentation slides
 - `README.md`: this page
 
 ## Contact
